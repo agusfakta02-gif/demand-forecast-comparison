@@ -1,0 +1,73 @@
+product_id,product_name,category,month,last_year,top_down,holt_winters
+P01,Notebook 38 Sheets,School,2026-12,567,591,587
+P01,Notebook 38 Sheets,School,2027-01,632,724,724
+P01,Notebook 38 Sheets,School,2027-02,511,573,575
+P02,Notebook 58 Sheets,School,2026-12,357,462,436
+P02,Notebook 58 Sheets,School,2027-01,483,590,560
+P02,Notebook 58 Sheets,School,2027-02,371,464,423
+P03,Pencil 2B,School,2026-12,1112,1329,1315
+P03,Pencil 2B,School,2027-01,1218,1484,1428
+P03,Pencil 2B,School,2027-02,1027,1269,1218
+P04,Eraser Box,School,2026-12,283,309,318
+P04,Eraser Box,School,2027-01,396,400,401
+P04,Eraser Box,School,2027-02,339,324,311
+P05,Pencil Case,School,2026-12,731,871,851
+P05,Pencil Case,School,2027-01,916,1022,1008
+P05,Pencil Case,School,2027-02,823,869,855
+P06,Crayon 12 Colors,School,2026-12,400,385,393
+P06,Crayon 12 Colors,School,2027-01,415,450,468
+P06,Crayon 12 Colors,School,2027-02,339,339,373
+P07,Copy Paper A4,Office,2026-12,1593,1614,1580
+P07,Copy Paper A4,Office,2027-01,1790,2105,2046
+P07,Copy Paper A4,Office,2027-02,1739,1758,1769
+P08,Ballpoint Pen,Office,2026-12,425,508,444
+P08,Ballpoint Pen,Office,2027-01,562,650,578
+P08,Ballpoint Pen,Office,2027-02,415,594,490
+P09,Stapler,Office,2026-12,412,412,489
+P09,Stapler,Office,2027-01,693,650,717
+P09,Stapler,Office,2027-02,544,493,554
+P10,Document Folder,Office,2026-12,310,335,339
+P10,Document Folder,Office,2027-01,383,464,461
+P10,Document Folder,Office,2027-02,338,393,390
+P11,Whiteboard Marker,Office,2026-12,622,621,672
+P11,Whiteboard Marker,Office,2027-01,777,869,890
+P11,Whiteboard Marker,Office,2027-02,599,649,692
+P12,Binder Clips,Office,2026-12,713,677,699
+P12,Binder Clips,Office,2027-01,823,902,931
+P12,Binder Clips,Office,2027-02,814,752,795
+P13,Battery AA,Household,2026-12,225,232,246
+P13,Battery AA,Household,2027-01,211,250,266
+P13,Battery AA,Household,2027-02,226,247,259
+P14,Battery AAA,Household,2026-12,509,559,530
+P14,Battery AAA,Household,2027-01,466,552,519
+P14,Battery AAA,Household,2027-02,473,568,520
+P15,LED Bulb,Household,2026-12,508,489,473
+P15,LED Bulb,Household,2027-01,588,595,581
+P15,LED Bulb,Household,2027-02,510,513,477
+P16,Extension Cord,Household,2026-12,737,771,711
+P16,Extension Cord,Household,2027-01,715,807,737
+P16,Extension Cord,Household,2027-02,699,804,757
+P17,Cutter Knife,Household,2026-12,934,996,942
+P17,Cutter Knife,Household,2027-01,813,954,900
+P17,Cutter Knife,Household,2027-02,764,915,863
+P18,Flashlight,Household,2026-12,491,540,489
+P18,Flashlight,Household,2027-01,530,508,460
+P18,Flashlight,Household,2027-02,421,496,443
+P19,Gift Wrap,Gift,2026-12,566,645,622
+P19,Gift Wrap,Gift,2027-01,406,388,380
+P19,Gift Wrap,Gift,2027-02,549,566,540
+P20,Gift Bag,Gift,2026-12,510,528,559
+P20,Gift Bag,Gift,2027-01,306,309,324
+P20,Gift Bag,Gift,2027-02,492,444,472
+P21,Greeting Card,Gift,2026-12,805,905,870
+P21,Greeting Card,Gift,2027-01,497,539,529
+P21,Greeting Card,Gift,2027-02,771,819,807
+P22,Ribbon Pack,Gift,2026-12,536,584,551
+P22,Ribbon Pack,Gift,2027-01,328,345,317
+P22,Ribbon Pack,Gift,2027-02,459,505,479
+P23,Photo Frame,Gift,2026-12,2017,2306,2177
+P23,Photo Frame,Gift,2027-01,1493,1441,1397
+P23,Photo Frame,Gift,2027-02,2023,2061,1990
+P24,Sticker Set,Gift,2026-12,853,897,871
+P24,Sticker Set,Gift,2027-01,495,576,570
+P24,Sticker Set,Gift,2027-02,661,770,750

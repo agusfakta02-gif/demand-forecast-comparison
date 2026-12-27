@@ -1,0 +1,289 @@
+product_id,product_name,category,round,month,actual,last_year,top_down,holt_winters
+P01,Notebook 38 Sheets,School,1,2025-12,567,465,520,511
+P01,Notebook 38 Sheets,School,1,2026-01,632,589,685,667
+P01,Notebook 38 Sheets,School,1,2026-02,511,477,540,525
+P01,Notebook 38 Sheets,School,2,2026-03,625,460,512,481
+P01,Notebook 38 Sheets,School,2,2026-04,541,470,526,491
+P01,Notebook 38 Sheets,School,2,2026-05,555,553,624,582
+P01,Notebook 38 Sheets,School,3,2026-06,902,707,868,874
+P01,Notebook 38 Sheets,School,3,2026-07,1055,980,1027,1057
+P01,Notebook 38 Sheets,School,3,2026-08,612,571,607,618
+P01,Notebook 38 Sheets,School,4,2026-09,460,469,550,527
+P01,Notebook 38 Sheets,School,4,2026-10,470,445,496,479
+P01,Notebook 38 Sheets,School,4,2026-11,453,439,506,490
+P02,Notebook 58 Sheets,School,1,2025-12,357,302,370,438
+P02,Notebook 58 Sheets,School,1,2026-01,483,393,456,540
+P02,Notebook 58 Sheets,School,1,2026-02,371,236,361,403
+P02,Notebook 58 Sheets,School,2,2026-03,316,290,395,372
+P02,Notebook 58 Sheets,School,2,2026-04,336,289,399,372
+P02,Notebook 58 Sheets,School,2,2026-05,360,354,466,438
+P02,Notebook 58 Sheets,School,3,2026-06,589,533,716,567
+P02,Notebook 58 Sheets,School,3,2026-07,761,612,856,674
+P02,Notebook 58 Sheets,School,3,2026-08,457,444,548,437
+P02,Notebook 58 Sheets,School,4,2026-09,408,343,489,385
+P02,Notebook 58 Sheets,School,4,2026-10,379,348,498,384
+P02,Notebook 58 Sheets,School,4,2026-11,380,348,467,363
+P03,Pencil 2B,School,1,2025-12,1112,1006,1083,1170
+P03,Pencil 2B,School,1,2026-01,1218,862,1250,1245
+P03,Pencil 2B,School,1,2026-02,1027,808,1069,1078
+P03,Pencil 2B,School,2,2026-03,988,731,892,941
+P03,Pencil 2B,School,2,2026-04,1169,804,988,1038
+P03,Pencil 2B,School,2,2026-05,1320,919,1122,1167
+P03,Pencil 2B,School,3,2026-06,1922,1387,1818,1753
+P03,Pencil 2B,School,3,2026-07,2046,2023,2551,2465
+P03,Pencil 2B,School,3,2026-08,1154,1122,1559,1455
+P03,Pencil 2B,School,4,2026-09,1059,989,1234,1122
+P03,Pencil 2B,School,4,2026-10,979,945,1253,1112
+P03,Pencil 2B,School,4,2026-11,1167,1062,1383,1231
+P04,Eraser Box,School,1,2025-12,283,346,353,334
+P04,Eraser Box,School,1,2026-01,396,385,430,406
+P04,Eraser Box,School,1,2026-02,339,313,320,303
+P04,Eraser Box,School,2,2026-03,326,316,327,298
+P04,Eraser Box,School,2,2026-04,267,296,344,311
+P04,Eraser Box,School,2,2026-05,347,377,375,342
+P04,Eraser Box,School,3,2026-06,510,537,485,506
+P04,Eraser Box,School,3,2026-07,494,522,582,605
+P04,Eraser Box,School,3,2026-08,376,358,361,376
+P04,Eraser Box,School,4,2026-09,329,281,308,293
+P04,Eraser Box,School,4,2026-10,315,309,334,319
+P04,Eraser Box,School,4,2026-11,318,327,309,296
+P05,Pencil Case,School,1,2025-12,731,760,849,845
+P05,Pencil Case,School,1,2026-01,916,902,981,977
+P05,Pencil Case,School,1,2026-02,823,746,810,807
+P05,Pencil Case,School,2,2026-03,731,602,672,697
+P05,Pencil Case,School,2,2026-04,635,627,677,704
+P05,Pencil Case,School,2,2026-05,795,670,690,718
+P05,Pencil Case,School,3,2026-06,1172,1104,1321,1239
+P05,Pencil Case,School,3,2026-07,1405,1412,1580,1474
+P05,Pencil Case,School,3,2026-08,885,853,1012,938
+P05,Pencil Case,School,4,2026-09,663,780,856,817
+P05,Pencil Case,School,4,2026-10,720,642,743,706
+P05,Pencil Case,School,4,2026-11,741,753,810,775
+P06,Crayon 12 Colors,School,1,2025-12,400,368,442,366
+P06,Crayon 12 Colors,School,1,2026-01,415,518,548,451
+P06,Crayon 12 Colors,School,1,2026-02,339,364,450,354
+P06,Crayon 12 Colors,School,2,2026-03,373,325,338,344
+P06,Crayon 12 Colors,School,2,2026-04,335,339,330,331
+P06,Crayon 12 Colors,School,2,2026-05,377,400,412,408
+P06,Crayon 12 Colors,School,3,2026-06,614,553,624,536
+P06,Crayon 12 Colors,School,3,2026-07,648,679,704,589
+P06,Crayon 12 Colors,School,3,2026-08,516,446,507,421
+P06,Crayon 12 Colors,School,4,2026-09,361,322,331,347
+P06,Crayon 12 Colors,School,4,2026-10,351,339,344,362
+P06,Crayon 12 Colors,School,4,2026-11,307,316,335,349
+P07,Copy Paper A4,Office,1,2025-12,1593,1455,1337,1401
+P07,Copy Paper A4,Office,1,2026-01,1790,1790,1846,1931
+P07,Copy Paper A4,Office,1,2026-02,1739,1349,1533,1593
+P07,Copy Paper A4,Office,2,2026-03,1718,1414,1482,1621
+P07,Copy Paper A4,Office,2,2026-04,1482,1328,1388,1515
+P07,Copy Paper A4,Office,2,2026-05,1616,1442,1421,1561
+P07,Copy Paper A4,Office,3,2026-06,1711,1437,1526,1546
+P07,Copy Paper A4,Office,3,2026-07,2033,1711,1844,1870
+P07,Copy Paper A4,Office,3,2026-08,1684,1468,1536,1550
+P07,Copy Paper A4,Office,4,2026-09,1804,1712,1872,1799
+P07,Copy Paper A4,Office,4,2026-10,1512,1652,1693,1636
+P07,Copy Paper A4,Office,4,2026-11,1603,1562,1823,1734
+P08,Ballpoint Pen,Office,1,2025-12,425,265,291,400
+P08,Ballpoint Pen,Office,1,2026-01,562,350,378,538
+P08,Ballpoint Pen,Office,1,2026-02,415,347,356,524
+P08,Ballpoint Pen,Office,2,2026-03,411,320,368,435
+P08,Ballpoint Pen,Office,2,2026-04,365,296,341,402
+P08,Ballpoint Pen,Office,2,2026-05,387,337,355,415
+P08,Ballpoint Pen,Office,3,2026-06,390,370,409,415
+P08,Ballpoint Pen,Office,3,2026-07,481,339,448,442
+P08,Ballpoint Pen,Office,3,2026-08,454,393,432,435
+P08,Ballpoint Pen,Office,4,2026-09,414,378,447,400
+P08,Ballpoint Pen,Office,4,2026-10,406,357,522,446
+P08,Ballpoint Pen,Office,4,2026-11,446,427,473,427
+P09,Stapler,Office,1,2025-12,412,537,601,482
+P09,Stapler,Office,1,2026-01,693,861,851,664
+P09,Stapler,Office,1,2026-02,544,645,656,498
+P09,Stapler,Office,2,2026-03,646,636,622,535
+P09,Stapler,Office,2,2026-04,486,541,564,484
+P09,Stapler,Office,2,2026-05,494,554,575,492
+P09,Stapler,Office,3,2026-06,492,623,600,560
+P09,Stapler,Office,3,2026-07,569,595,589,550
+P09,Stapler,Office,3,2026-08,552,571,561,523
+P09,Stapler,Office,4,2026-09,514,540,469,496
+P09,Stapler,Office,4,2026-10,509,487,453,481
+P09,Stapler,Office,4,2026-11,512,420,433,464
+P10,Document Folder,Office,1,2025-12,310,274,301,281
+P10,Document Folder,Office,1,2026-01,383,333,449,419
+P10,Document Folder,Office,1,2026-02,338,314,364,345
+P10,Document Folder,Office,2,2026-03,340,285,377,333
+P10,Document Folder,Office,2,2026-04,266,318,366,330
+P10,Document Folder,Office,2,2026-05,336,320,383,343
+P10,Document Folder,Office,3,2026-06,342,263,323,310
+P10,Document Folder,Office,3,2026-07,379,332,366,358
+P10,Document Folder,Office,3,2026-08,373,298,337,324
+P10,Document Folder,Office,4,2026-09,371,320,352,347
+P10,Document Folder,Office,4,2026-10,344,317,362,354
+P10,Document Folder,Office,4,2026-11,365,258,323,308
+P11,Whiteboard Marker,Office,1,2025-12,622,564,618,618
+P11,Whiteboard Marker,Office,1,2026-01,777,731,835,841
+P11,Whiteboard Marker,Office,1,2026-02,599,625,655,658
+P11,Whiteboard Marker,Office,2,2026-03,651,539,688,628
+P11,Whiteboard Marker,Office,2,2026-04,552,565,620,578
+P11,Whiteboard Marker,Office,2,2026-05,608,655,688,645
+P11,Whiteboard Marker,Office,3,2026-06,605,579,641,624
+P11,Whiteboard Marker,Office,3,2026-07,659,638,703,680
+P11,Whiteboard Marker,Office,3,2026-08,749,615,672,648
+P11,Whiteboard Marker,Office,4,2026-09,749,563,669,663
+P11,Whiteboard Marker,Office,4,2026-10,702,627,672,672
+P11,Whiteboard Marker,Office,4,2026-11,773,668,693,696
+P12,Binder Clips,Office,1,2025-12,713,650,819,717
+P12,Binder Clips,Office,1,2026-01,823,1023,1140,1006
+P12,Binder Clips,Office,1,2026-02,814,862,932,815
+P12,Binder Clips,Office,2,2026-03,795,693,761,781
+P12,Binder Clips,Office,2,2026-04,720,666,665,684
+P12,Binder Clips,Office,2,2026-05,671,753,711,734
+P12,Binder Clips,Office,3,2026-06,674,681,752,764
+P12,Binder Clips,Office,3,2026-07,666,793,755,771
+P12,Binder Clips,Office,3,2026-08,602,708,724,737
+P12,Binder Clips,Office,4,2026-09,701,724,733,755
+P12,Binder Clips,Office,4,2026-10,706,694,685,707
+P12,Binder Clips,Office,4,2026-11,648,638,671,690
+P13,Battery AA,Household,1,2025-12,225,184,203,198
+P13,Battery AA,Household,1,2026-01,211,196,234,226
+P13,Battery AA,Household,1,2026-02,226,206,215,211
+P13,Battery AA,Household,2,2026-03,249,211,228,224
+P13,Battery AA,Household,2,2026-04,229,191,204,201
+P13,Battery AA,Household,2,2026-05,196,178,206,202
+P13,Battery AA,Household,3,2026-06,228,196,200,204
+P13,Battery AA,Household,3,2026-07,221,170,192,193
+P13,Battery AA,Household,3,2026-08,187,187,208,209
+P13,Battery AA,Household,4,2026-09,230,207,209,211
+P13,Battery AA,Household,4,2026-10,218,183,217,218
+P13,Battery AA,Household,4,2026-11,255,186,196,198
+P14,Battery AAA,Household,1,2025-12,509,387,443,459
+P14,Battery AAA,Household,1,2026-01,466,419,448,467
+P14,Battery AAA,Household,1,2026-02,473,435,444,465
+P14,Battery AAA,Household,2,2026-03,567,436,567,515
+P14,Battery AAA,Household,2,2026-04,455,466,519,482
+P14,Battery AAA,Household,2,2026-05,482,412,445,415
+P14,Battery AAA,Household,3,2026-06,465,423,506,446
+P14,Battery AAA,Household,3,2026-07,399,440,542,477
+P14,Battery AAA,Household,3,2026-08,474,498,565,501
+P14,Battery AAA,Household,4,2026-09,433,426,445,485
+P14,Battery AAA,Household,4,2026-10,535,434,463,508
+P14,Battery AAA,Household,4,2026-11,565,442,487,528
+P15,LED Bulb,Household,1,2025-12,508,498,443,439
+P15,LED Bulb,Household,1,2026-01,588,560,551,549
+P15,LED Bulb,Household,1,2026-02,510,489,449,443
+P15,LED Bulb,Household,2,2026-03,574,561,501,577
+P15,LED Bulb,Household,2,2026-04,522,512,488,568
+P15,LED Bulb,Household,2,2026-05,514,485,421,502
+P15,LED Bulb,Household,3,2026-06,451,433,394,495
+P15,LED Bulb,Household,3,2026-07,469,403,391,492
+P15,LED Bulb,Household,3,2026-08,485,529,428,538
+P15,LED Bulb,Household,4,2026-09,542,516,483,477
+P15,LED Bulb,Household,4,2026-10,516,580,515,503
+P15,LED Bulb,Household,4,2026-11,520,453,497,489
+P16,Extension Cord,Household,1,2025-12,737,625,629,626
+P16,Extension Cord,Household,1,2026-01,715,609,676,670
+P16,Extension Cord,Household,1,2026-02,699,634,718,706
+P16,Extension Cord,Household,2,2026-03,781,711,749,781
+P16,Extension Cord,Household,2,2026-04,651,653,667,701
+P16,Extension Cord,Household,2,2026-05,641,581,655,680
+P16,Extension Cord,Household,3,2026-06,596,560,641,643
+P16,Extension Cord,Household,3,2026-07,604,594,649,650
+P16,Extension Cord,Household,3,2026-08,644,671,709,716
+P16,Extension Cord,Household,4,2026-09,653,594,647,636
+P16,Extension Cord,Household,4,2026-10,709,654,669,662
+P16,Extension Cord,Household,4,2026-11,773,608,678,665
+P17,Cutter Knife,Household,1,2025-12,934,815,906,901
+P17,Cutter Knife,Household,1,2026-01,813,806,913,903
+P17,Cutter Knife,Household,1,2026-02,764,773,885,872
+P17,Cutter Knife,Household,2,2026-03,1002,867,957,866
+P17,Cutter Knife,Household,2,2026-04,853,754,847,763
+P17,Cutter Knife,Household,2,2026-05,839,708,833,747
+P17,Cutter Knife,Household,3,2026-06,707,744,996,852
+P17,Cutter Knife,Household,3,2026-07,834,902,1055,924
+P17,Cutter Knife,Household,3,2026-08,778,817,941,828
+P17,Cutter Knife,Household,4,2026-09,822,735,841,794
+P17,Cutter Knife,Household,4,2026-10,896,811,933,881
+P17,Cutter Knife,Household,4,2026-11,824,850,937,895
+P18,Flashlight,Household,1,2025-12,491,521,535,545
+P18,Flashlight,Household,1,2026-01,530,400,488,486
+P18,Flashlight,Household,1,2026-02,421,449,523,522
+P18,Flashlight,Household,2,2026-03,481,519,579,557
+P18,Flashlight,Household,2,2026-04,527,421,500,479
+P18,Flashlight,Household,2,2026-05,438,476,525,507
+P18,Flashlight,Household,3,2026-06,433,471,487,491
+P18,Flashlight,Household,3,2026-07,408,422,483,479
+P18,Flashlight,Household,3,2026-08,455,413,475,472
+P18,Flashlight,Household,4,2026-09,394,449,513,439
+P18,Flashlight,Household,4,2026-10,459,499,599,502
+P18,Flashlight,Household,4,2026-11,480,510,589,487
+P19,Gift Wrap,Gift,1,2025-12,566,626,654,646
+P19,Gift Wrap,Gift,1,2026-01,406,310,379,371
+P19,Gift Wrap,Gift,1,2026-02,549,579,544,539
+P19,Gift Wrap,Gift,2,2026-03,366,391,378,394
+P19,Gift Wrap,Gift,2,2026-04,378,342,360,375
+P19,Gift Wrap,Gift,2,2026-05,335,372,382,397
+P19,Gift Wrap,Gift,3,2026-06,397,475,483,438
+P19,Gift Wrap,Gift,3,2026-07,378,366,438,393
+P19,Gift Wrap,Gift,3,2026-08,374,389,399,361
+P19,Gift Wrap,Gift,4,2026-09,296,390,386,368
+P19,Gift Wrap,Gift,4,2026-10,355,375,383,364
+P19,Gift Wrap,Gift,4,2026-11,464,412,452,427
+P20,Gift Bag,Gift,1,2025-12,510,540,555,556
+P20,Gift Bag,Gift,1,2026-01,306,321,318,318
+P20,Gift Bag,Gift,1,2026-02,492,444,449,449
+P20,Gift Bag,Gift,2,2026-03,335,308,288,322
+P20,Gift Bag,Gift,2,2026-04,362,338,296,329
+P20,Gift Bag,Gift,2,2026-05,371,308,320,358
+P20,Gift Bag,Gift,3,2026-06,374,384,400,379
+P20,Gift Bag,Gift,3,2026-07,375,357,361,342
+P20,Gift Bag,Gift,3,2026-08,355,324,326,309
+P20,Gift Bag,Gift,4,2026-09,335,327,348,317
+P20,Gift Bag,Gift,4,2026-10,304,373,360,329
+P20,Gift Bag,Gift,4,2026-11,429,371,406,373
+P21,Greeting Card,Gift,1,2025-12,805,774,747,796
+P21,Greeting Card,Gift,1,2026-01,497,450,453,481
+P21,Greeting Card,Gift,1,2026-02,771,641,690,731
+P21,Greeting Card,Gift,2,2026-03,499,515,503,526
+P21,Greeting Card,Gift,2,2026-04,451,415,473,492
+P21,Greeting Card,Gift,2,2026-05,637,503,534,557
+P21,Greeting Card,Gift,3,2026-06,642,459,612,577
+P21,Greeting Card,Gift,3,2026-07,642,605,563,543
+P21,Greeting Card,Gift,3,2026-08,477,531,564,537
+P21,Greeting Card,Gift,4,2026-09,569,499,541,502
+P21,Greeting Card,Gift,4,2026-10,582,527,586,543
+P21,Greeting Card,Gift,4,2026-11,673,641,714,659
+P22,Ribbon Pack,Gift,1,2025-12,536,478,475,498
+P22,Ribbon Pack,Gift,1,2026-01,328,265,264,278
+P22,Ribbon Pack,Gift,1,2026-02,459,361,418,436
+P22,Ribbon Pack,Gift,2,2026-03,306,322,333,365
+P22,Ribbon Pack,Gift,2,2026-04,351,282,297,325
+P22,Ribbon Pack,Gift,2,2026-05,345,274,322,354
+P22,Ribbon Pack,Gift,3,2026-06,417,349,386,406
+P22,Ribbon Pack,Gift,3,2026-07,368,299,329,346
+P22,Ribbon Pack,Gift,3,2026-08,324,319,320,333
+P22,Ribbon Pack,Gift,4,2026-09,294,252,312,328
+P22,Ribbon Pack,Gift,4,2026-10,362,303,314,334
+P22,Ribbon Pack,Gift,4,2026-11,348,385,382,404
+P23,Photo Frame,Gift,1,2025-12,2017,1972,2022,2134
+P23,Photo Frame,Gift,1,2026-01,1493,1256,1232,1299
+P23,Photo Frame,Gift,1,2026-02,2023,1540,1792,1869
+P23,Photo Frame,Gift,2,2026-03,1430,1310,1440,1445
+P23,Photo Frame,Gift,2,2026-04,1425,1326,1328,1335
+P23,Photo Frame,Gift,2,2026-05,1451,1435,1530,1533
+P23,Photo Frame,Gift,3,2026-06,1646,1494,1534,1617
+P23,Photo Frame,Gift,3,2026-07,1498,1539,1439,1521
+P23,Photo Frame,Gift,3,2026-08,1400,1169,1369,1435
+P23,Photo Frame,Gift,4,2026-09,1343,1283,1420,1385
+P23,Photo Frame,Gift,4,2026-10,1470,1358,1440,1404
+P23,Photo Frame,Gift,4,2026-11,1331,1676,1719,1684
+P24,Sticker Set,Gift,1,2025-12,853,646,741,727
+P24,Sticker Set,Gift,1,2026-01,495,448,523,508
+P24,Sticker Set,Gift,1,2026-02,661,638,677,665
+P24,Sticker Set,Gift,2,2026-03,572,424,427,465
+P24,Sticker Set,Gift,2,2026-04,497,386,439,473
+P24,Sticker Set,Gift,2,2026-05,492,454,478,519
+P24,Sticker Set,Gift,3,2026-06,535,518,583,581
+P24,Sticker Set,Gift,3,2026-07,540,526,547,549
+P24,Sticker Set,Gift,3,2026-08,545,383,450,446
+P24,Sticker Set,Gift,4,2026-09,498,432,487,487
+P24,Sticker Set,Gift,4,2026-10,534,476,513,509
+P24,Sticker Set,Gift,4,2026-11,640,563,638,631
